@@ -1,0 +1,39 @@
+/* Center only the counter box */
+#count{
+    text-align: center;
+
+    width: 400px;
+
+    margin: 100px auto; /* center horizontally */
+
+    padding: 20px;
+
+    border: 2px solid rgb(222, 16, 16);
+    border-radius: 10px;
+}
+
+/* Counter value */
+#myCount{
+    font-size: 60px;
+    margin-bottom: 30px;
+    color: darkblue;
+}
+
+/* Buttons */
+button{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: #45a049;
+    transform: translateY(-3px);
+}
